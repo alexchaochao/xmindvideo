@@ -1,0 +1,22 @@
+{
+  "valid": true,
+  "error_count": 0,
+  "warning_count": 2,
+  "issues": [
+    {
+      "level": "warning",
+      "path": "$.children[0].present.bullets[1]",
+      "message": "bullet is long (29 chars)"
+    },
+    {
+      "level": "warning",
+      "path": "$.children[1].present.bullets[1]",
+      "message": "bullet is long (29 chars)"
+    }
+  ],
+  "stats": {
+    "topic": "AI Learning",
+    "branch_count": 2,
+    "node_count": 3
+  }
+}

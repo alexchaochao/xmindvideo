@@ -1,0 +1,103 @@
+{
+  "AI学习方法论": {
+    "topic": "AI学习方法论",
+    "children": [
+      {
+        "topic": "尝试优秀的AI模型工具",
+        "children": [
+          {
+            "topic": "OpenAI"
+          },
+          {
+            "topic": "Gemini"
+          },
+          {
+            "topic": "Claude"
+          },
+          {
+            "topic": "DeepSeek"
+          }
+        ],
+        "relationship": "与‘逐步深入了解’存在定期更新关联"
+      },
+      {
+        "topic": "逐步深入了解目前AI的应用和边界",
+        "children": [
+          {
+            "topic": "大模型",
+            "children": [
+              {
+                "topic": "prompt",
+                "children": [
+                  {
+                    "topic": "SMART原则"
+                  },
+                  {
+                    "topic": "4W1H原则"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "agent",
+            "content": "大模型+工具+主题任务"
+          },
+          {
+            "topic": "工作流",
+            "content": "若干agent+工具+接口"
+          },
+          {
+            "topic": "claw平台",
+            "content": "claw有很高权限，具备任务安排和主机使用的助手管家"
+          }
+        ]
+      },
+      {
+        "topic": "你想/可以做什么",
+        "children": [
+          {
+            "topic": "结合外部需求"
+          },
+          {
+            "topic": "结合自己的兴趣点"
+          },
+          {
+            "topic": "结合自己的背景：学习、工作"
+          },
+          {
+            "topic": "应用",
+            "children": [
+              {
+                "topic": "个人邮件/信息助手"
+              },
+              {
+                "topic": "个人自动化运营流"
+              },
+              {
+                "topic": "投资套利工具"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topic": "生产工具",
+        "children": [
+          {
+            "topic": "模型API"
+          },
+          {
+            "topic": "传统工具: google、yt-dlp、ffmpeg"
+          },
+          {
+            "topic": "工作流: coze、autogen、n8n、dify"
+          },
+          {
+            "topic": "vibecoding: cursor、copilot、codex、opux"
+          }
+        ]
+      }
+    ]
+  }
+}

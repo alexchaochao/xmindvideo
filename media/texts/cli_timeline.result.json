@@ -1,0 +1,10 @@
+{
+  "command": "timeline",
+  "status": "success",
+  "artifacts": {
+    "timeline_json": "media\\texts\\cli_timeline.plan.json"
+  },
+  "warnings": [],
+  "errors": [],
+  "plan_count": 1
+}

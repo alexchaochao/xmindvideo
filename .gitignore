@@ -1,0 +1,15 @@
+ppyolo_tiny_650e_coco.tar.gz
+Python-3.13.0.tgz
+train-images-idx3-ubyte.gz
+*.svg
+*.MP4
+*.log
+web_jobs/*
+cifar-10-batches-py.zip
+test.zip
+.venv/*
+.venv-py38-backup-20260329/*
+meidia/*
+.tools/*
+*.pyc
+*.mp3

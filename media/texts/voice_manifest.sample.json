@@ -1,0 +1,593 @@
+{
+  "version": 1,
+  "provider": "edge_tts",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "node_count": 27,
+  "nodes": {
+    "root__root": {
+      "node_id": "root__root",
+      "title": "AI学习方法论",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "AI学习方法论",
+      "subtitle_text": "AI学习方法论",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_09f78a0bd160.mp3",
+      "duration": 2.232,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 2.232,
+          "text": "AI学习方法论"
+        }
+      ]
+    },
+    "root__root_c1": {
+      "node_id": "root__root_c1",
+      "title": "尝试优秀的AI模型工具",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "尝试优秀的AI模型工具",
+      "subtitle_text": "尝试优秀的AI模型工具",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c1_1b72e9db8504.mp3",
+      "duration": 3.048,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 3.048,
+          "text": "尝试优秀的AI模型工具"
+        }
+      ]
+    },
+    "root__root_c1_c1": {
+      "node_id": "root__root_c1_c1",
+      "title": "OpenAI",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "OpenAI",
+      "subtitle_text": "OpenAI",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c1_c1_0a03ad447421.mp3",
+      "duration": 1.632,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 1.632,
+          "text": "OpenAI"
+        }
+      ]
+    },
+    "root__root_c1_c2": {
+      "node_id": "root__root_c1_c2",
+      "title": "Gemini",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "Gemini",
+      "subtitle_text": "Gemini",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c1_c2_ca6f4eb359ca.mp3",
+      "duration": 1.368,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 1.368,
+          "text": "Gemini"
+        }
+      ]
+    },
+    "root__root_c1_c3": {
+      "node_id": "root__root_c1_c3",
+      "title": "Claude",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "Claude",
+      "subtitle_text": "Claude",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c1_c3_7bebd51b4dad.mp3",
+      "duration": 1.176,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 1.176,
+          "text": "Claude"
+        }
+      ]
+    },
+    "root__root_c1_c4": {
+      "node_id": "root__root_c1_c4",
+      "title": "DeepSeek",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "DeepSeek",
+      "subtitle_text": "DeepSeek",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c1_c4_ddd20937b861.mp3",
+      "duration": 1.368,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 1.368,
+          "text": "DeepSeek"
+        }
+      ]
+    },
+    "root__root_c2": {
+      "node_id": "root__root_c2",
+      "title": "逐步深入了解目前AI的应用和边界",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "逐步深入了解目前AI的应用和边界",
+      "subtitle_text": "逐步深入了解目前AI的应用和边界",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c2_c8d0c95fcee7.mp3",
+      "duration": 3.864,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 3.864,
+          "text": "逐步深入了解目前AI的应用和边界"
+        }
+      ]
+    },
+    "root__root_c2_c1": {
+      "node_id": "root__root_c2_c1",
+      "title": "大模型",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "大模型",
+      "subtitle_text": "大模型",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c2_c1_62299874d116.mp3",
+      "duration": 1.488,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 1.488,
+          "text": "大模型"
+        }
+      ]
+    },
+    "root__root_c2_c1_c1": {
+      "node_id": "root__root_c2_c1_c1",
+      "title": "prompt",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "prompt",
+      "subtitle_text": "prompt",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c2_c1_c1_867e0b204d47.mp3",
+      "duration": 1.176,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 1.176,
+          "text": "prompt"
+        }
+      ]
+    },
+    "root__root_c2_c1_c1_c1": {
+      "node_id": "root__root_c2_c1_c1_c1",
+      "title": "SMART原则",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "SMART原则",
+      "subtitle_text": "SMART原则",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c2_c1_c1_c1_78e26c8d1783.mp3",
+      "duration": 1.68,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 1.68,
+          "text": "SMART原则"
+        }
+      ]
+    },
+    "root__root_c2_c1_c1_c2": {
+      "node_id": "root__root_c2_c1_c1_c2",
+      "title": "4W1H原则",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "4W1H原则",
+      "subtitle_text": "4W1H原则",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c2_c1_c1_c2_7c355b49a33f.mp3",
+      "duration": 2.544,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 2.544,
+          "text": "4W1H原则"
+        }
+      ]
+    },
+    "root__root_c2_c2": {
+      "node_id": "root__root_c2_c2",
+      "title": "agent",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "agent",
+      "subtitle_text": "agent",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c2_c2_2d2b7836c7cf.mp3",
+      "duration": 1.296,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 1.296,
+          "text": "agent"
+        }
+      ]
+    },
+    "root__root_c2_c3": {
+      "node_id": "root__root_c2_c3",
+      "title": "工作流",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "工作流",
+      "subtitle_text": "工作流",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c2_c3_28731df313c9.mp3",
+      "duration": 1.44,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 1.44,
+          "text": "工作流"
+        }
+      ]
+    },
+    "root__root_c2_c4": {
+      "node_id": "root__root_c2_c4",
+      "title": "claw平台",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "claw平台",
+      "subtitle_text": "claw平台",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c2_c4_4fb2a32aaa1d.mp3",
+      "duration": 1.584,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 1.584,
+          "text": "claw平台"
+        }
+      ]
+    },
+    "root__root_c3": {
+      "node_id": "root__root_c3",
+      "title": "你想/可以做什么",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "你想/可以做什么",
+      "subtitle_text": "你想/可以做什么",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c3_0c6c7640ac0f.mp3",
+      "duration": 2.136,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 2.136,
+          "text": "你想/可以做什么"
+        }
+      ]
+    },
+    "root__root_c3_c1": {
+      "node_id": "root__root_c3_c1",
+      "title": "结合外部需求",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "结合外部需求",
+      "subtitle_text": "结合外部需求",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c3_c1_980b6218bd56.mp3",
+      "duration": 2.088,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 2.088,
+          "text": "结合外部需求"
+        }
+      ]
+    },
+    "root__root_c3_c2": {
+      "node_id": "root__root_c3_c2",
+      "title": "结合自己的兴趣点",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "结合自己的兴趣点",
+      "subtitle_text": "结合自己的兴趣点",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c3_c2_8886eb72fb70.mp3",
+      "duration": 2.208,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 2.208,
+          "text": "结合自己的兴趣点"
+        }
+      ]
+    },
+    "root__root_c3_c3": {
+      "node_id": "root__root_c3_c3",
+      "title": "结合自己的背景：学习、工作",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "结合自己的背景：学习、工作",
+      "subtitle_text": "结合自己的背景：学习、工作",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c3_c3_1f78c4f5247d.mp3",
+      "duration": 3.576,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 3.576,
+          "text": "结合自己的背景：学习、工作"
+        }
+      ]
+    },
+    "root__root_c3_c4": {
+      "node_id": "root__root_c3_c4",
+      "title": "应用",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "应用",
+      "subtitle_text": "应用",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c3_c4_96b8b36b06ce.mp3",
+      "duration": 1.224,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 1.224,
+          "text": "应用"
+        }
+      ]
+    },
+    "root__root_c3_c4_c1": {
+      "node_id": "root__root_c3_c4_c1",
+      "title": "个人邮件/信息助手",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "个人邮件/信息助手",
+      "subtitle_text": "个人邮件/信息助手",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c3_c4_c1_2fc274266d87.mp3",
+      "duration": 2.496,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 2.496,
+          "text": "个人邮件/信息助手"
+        }
+      ]
+    },
+    "root__root_c3_c4_c2": {
+      "node_id": "root__root_c3_c4_c2",
+      "title": "个人自动化运营流",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "个人自动化运营流",
+      "subtitle_text": "个人自动化运营流",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c3_c4_c2_b1c1666fad9f.mp3",
+      "duration": 2.28,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 2.28,
+          "text": "个人自动化运营流"
+        }
+      ]
+    },
+    "root__root_c3_c4_c3": {
+      "node_id": "root__root_c3_c4_c3",
+      "title": "投资套利工具",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "投资套利工具",
+      "subtitle_text": "投资套利工具",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c3_c4_c3_2adc1e6ed55c.mp3",
+      "duration": 1.968,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 1.968,
+          "text": "投资套利工具"
+        }
+      ]
+    },
+    "root__root_c4": {
+      "node_id": "root__root_c4",
+      "title": "生产工具",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "生产工具",
+      "subtitle_text": "生产工具",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c4_fa53b562dbaa.mp3",
+      "duration": 1.704,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 1.704,
+          "text": "生产工具"
+        }
+      ]
+    },
+    "root__root_c4_c1": {
+      "node_id": "root__root_c4_c1",
+      "title": "模型API",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "模型API",
+      "subtitle_text": "模型API",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c4_c1_281b4b462189.mp3",
+      "duration": 2.016,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 2.016,
+          "text": "模型API"
+        }
+      ]
+    },
+    "root__root_c4_c2": {
+      "node_id": "root__root_c4_c2",
+      "title": "传统工具: google、yt-dlp、ffmpeg",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "传统工具: google、yt-dlp、ffmpeg",
+      "subtitle_text": "传统工具: google、yt-dlp、ffmpeg",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c4_c2_2338daf5c4e2.mp3",
+      "duration": 4.296,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 3.265,
+          "text": "传统工具: google、yt-dlp、"
+        },
+        {
+          "index": 2,
+          "start": 3.265,
+          "duration": 1.031,
+          "text": "ffmpeg"
+        }
+      ]
+    },
+    "root__root_c4_c3": {
+      "node_id": "root__root_c4_c3",
+      "title": "工作流: coze、autogen、n8n、dify",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "工作流: coze、autogen、n8n、dify",
+      "subtitle_text": "工作流: coze、autogen、n8n、dify",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c4_c3_32a207667083.mp3",
+      "duration": 4.488,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 3.77,
+          "text": "工作流: coze、autogen、n8n、"
+        },
+        {
+          "index": 2,
+          "start": 3.77,
+          "duration": 0.718,
+          "text": "dify"
+        }
+      ]
+    },
+    "root__root_c4_c4": {
+      "node_id": "root__root_c4_c4",
+      "title": "vibecoding: cursor、copilot、codex、opux",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "vibecoding: cursor、copilot、codex、opux",
+      "subtitle_text": "vibecoding: cursor、copilot、codex、opux",
+      "audio_path": "e:\\selfproject\\movemoive\\media\\audio\\sample\\root__root_c4_c4_35870b3fc9e0.mp3",
+      "duration": 4.848,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 2.424,
+          "text": "vibecoding: cursor、"
+        },
+        {
+          "index": 2,
+          "start": 2.424,
+          "duration": 2.424,
+          "text": "copilot、codex、opux"
+        }
+      ]
+    }
+  }
+}

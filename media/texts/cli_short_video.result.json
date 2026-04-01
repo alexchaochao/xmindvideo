@@ -1,0 +1,34 @@
+{
+  "command": "short-video",
+  "status": "success",
+  "artifacts": {
+    "rendered_video": "media\\videos\\short_video_renderer\\1920p15\\cli_result_smoke.mp4",
+    "voiced_video": "media\\videos\\short_video_renderer\\1920p15\\cli_result_smoke_voiced.mp4",
+    "voice_manifest_json": "media\\texts\\cli_result_smoke.auto_voice_manifest.json"
+  },
+  "warnings": [],
+  "errors": [],
+  "auto_voice": true,
+  "validation": {
+    "valid": true,
+    "error_count": 0,
+    "warning_count": 2,
+    "issues": [
+      {
+        "level": "warning",
+        "path": "$.children[0].present.bullets[1]",
+        "message": "bullet is long (29 chars)"
+      },
+      {
+        "level": "warning",
+        "path": "$.children[1].present.bullets[1]",
+        "message": "bullet is long (29 chars)"
+      }
+    ],
+    "stats": {
+      "topic": "AI Learning",
+      "branch_count": 2,
+      "node_count": 3
+    }
+  }
+}

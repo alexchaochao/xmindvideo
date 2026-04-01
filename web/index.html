@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MoveMoive Short Video Web</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 16px; background: #f6f7fb; color: #111827; }
+    h1 { margin-top: 0; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 12px; }
+    label { display: block; font-size: 13px; margin: 8px 0 4px; color: #374151; }
+    input, select, textarea, button { width: 100%; box-sizing: border-box; padding: 8px; border: 1px solid #d1d5db; border-radius: 8px; }
+    textarea { min-height: 280px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    button { background: #2563eb; color: white; border: none; cursor: pointer; font-weight: 600; }
+    button.secondary { background: #374151; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .status { font-weight: bold; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 10px; border-radius: 8px; overflow: auto; max-height: 260px; }
+    video { width: 100%; border-radius: 8px; background: #111827; }
+    .kv { display: grid; grid-template-columns: 120px 1fr; gap: 6px 10px; font-size: 13px; margin: 8px 0; }
+    .muted { color: #6b7280; }
+    .section { margin-top: 14px; }
+    .list { display: grid; gap: 6px; margin-top: 8px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; word-break: break-all; }
+    .pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; background: #e5e7eb; color: #111827; }
+    .warn { color: #92400e; }
+    .error { color: #b91c1c; }
+  </style>
+</head>
+<body>
+  <h1>MoveMoive Short Video Web</h1>
+  <div class="grid">
+    <div class="card">
+      <h3>1) Upload XMind and Parse</h3>
+      <label>XMind File</label>
+      <input id="xmindFile" type="file" accept=".xmind" />
+      <div class="row">
+        <div>
+          <label>Sheet Index</label>
+          <input id="sheetIndex" type="number" min="0" value="0" />
+        </div>
+        <div style="display:flex;align-items:flex-end;">
+          <button id="parseBtn" class="secondary">Parse to JSON</button>
+        </div>
+      </div>
+
+      <h3>2) Render Parameters</h3>
+      <label>Render Preset</label>
+      <select id="renderPreset">
+        <option value="short_video" selected>short_video</option>
+        <option value="classic_mindmap">classic_mindmap</option>
+      </select>
+      <div class="row">
+        <div>
+          <label>Scene Name</label>
+          <input id="sceneName" type="text" value="ShortVideoRendererScene" />
+        </div>
+        <div>
+          <label>Manim File</label>
+          <input id="manimFile" type="text" value="short_video_renderer.py" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Quality</label>
+          <select id="quality">
+            <option value="l" selected>l</option>
+            <option value="m">m</option>
+            <option value="h">h</option>
+            <option value="p">p</option>
+            <option value="k">k</option>
+          </select>
+        </div>
+        <div>
+          <label>Growth Style</label>
+          <select id="growthStyle">
+            <option value="line_then_node" selected>line_then_node</option>
+            <option value="grow_from_parent">grow_from_parent</option>
+            <option value="cascade">cascade</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Split Level</label>
+          <select id="splitLevel">
+            <option value="0" selected>0</option>
+            <option value="1">1</option>
+          </select>
+        </div>
+        <div>
+          <label>Background Color</label>
+          <input id="bgColor" type="text" placeholder="#FDE68A" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Text Color Scheme</label>
+          <input id="textScheme" type="text" placeholder="#1F2937,#111827,#334155" />
+        </div>
+        <div>
+          <label>Text Color (override all levels)</label>
+          <input id="textColor" type="text" placeholder="#111827" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Layout Mode</label>
+          <select id="layoutMode">
+            <option value="">(default)</option>
+            <option value="hierarchical">hierarchical</option>
+            <option value="directional">directional</option>
+          </select>
+        </div>
+        <div>
+          <label>Connector Style</label>
+          <select id="connectorStyle">
+            <option value="">(default)</option>
+            <option value="orthogonal">orthogonal</option>
+            <option value="straight">straight</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Node Scale</label>
+          <input id="nodeScale" type="number" step="0.01" placeholder="1.15" />
+        </div>
+        <div>
+          <label>Min Fit Scale</label>
+          <input id="minFitScale" type="number" step="0.01" placeholder="0.78" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Horizontal Gap</label>
+          <input id="horizontalGap" type="number" step="0.01" placeholder="1.8" />
+        </div>
+        <div>
+          <label>Vertical Gap</label>
+          <input id="verticalGap" type="number" step="0.01" placeholder="2.0" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Font Size</label>
+          <input id="fontSize" type="number" min="1" placeholder="28" />
+        </div>
+        <div>
+          <label>Speed Factor</label>
+          <input id="speedFactor" type="number" step="0.01" placeholder="1.0" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Target Duration (sec)</label>
+          <input id="targetDuration" type="number" step="0.1" placeholder="12" />
+        </div>
+        <div>
+          <label>Final Wait (sec)</label>
+          <input id="finalWait" type="number" step="0.1" placeholder="0.8" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Frame Padding</label>
+          <input id="framePadding" type="number" step="0.01" placeholder="0.2" />
+        </div>
+        <div>
+          <label>Wrap Chars</label>
+          <input id="wrapChars" type="number" min="1" placeholder="20" />
+        </div>
+      </div>
+
+      <h3>2b) Short Video Audio</h3>
+      <div class="row">
+        <div>
+          <label>Auto Voice</label>
+          <select id="autoVoice">
+            <option value="true" selected>true</option>
+            <option value="false">false</option>
+          </select>
+        </div>
+        <div>
+          <label>Output Name</label>
+          <input id="outputName" type="text" placeholder="web_short_video" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Voice</label>
+          <input id="voice" type="text" placeholder="zh-CN-XiaoxiaoNeural" />
+        </div>
+        <div>
+          <label>Voice Manifest JSON</label>
+          <input id="voiceManifestJson" type="text" placeholder="media/texts/voice_manifest.json" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Rate</label>
+          <input id="voiceRate" type="text" placeholder="+0%" />
+        </div>
+        <div>
+          <label>Pitch</label>
+          <input id="voicePitch" type="text" placeholder="+0Hz" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Volume</label>
+          <input id="voiceVolume" type="text" placeholder="+0%" />
+        </div>
+        <div class="muted" style="display:flex;align-items:flex-end;">Only applies to short_video preset.</div>
+      </div>
+
+      <h3>3) Presentation and Camera</h3>
+      <div class="row">
+        <div>
+          <label>Presentation Mode</label>
+          <select id="presentationMode">
+            <option value="branch_first_root_last" selected>branch_first_root_last</option>
+            <option value="root_first">root_first</option>
+          </select>
+        </div>
+        <div>
+          <label>Camera Mode</label>
+          <select id="cameraMode">
+            <option value="dual_layer_center" selected>dual_layer_center</option>
+            <option value="branch_focus">branch_focus</option>
+            <option value="branch_layer_center">branch_layer_center</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Camera Focus Padding</label>
+          <input id="cameraFocusPadding" type="number" step="0.01" placeholder="0.22" />
+        </div>
+        <div>
+          <label>Max Focus Scale</label>
+          <input id="cameraMaxFocusScale" type="number" step="0.01" placeholder="2.8" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Focus Run Time</label>
+          <input id="cameraFocusRunTime" type="number" step="0.01" placeholder="0.52" />
+        </div>
+        <div>
+          <label>Return Run Time</label>
+          <input id="cameraReturnRunTime" type="number" step="0.01" placeholder="0.42" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Branch Switch Delay</label>
+          <input id="branchSwitchDelay" type="number" step="0.01" placeholder="0.22" />
+        </div>
+        <div>
+          <label>Root Reveal Delay</label>
+          <input id="rootRevealDelay" type="number" step="0.01" placeholder="0.20" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Overview Dim Opacity</label>
+          <input id="overviewDimOpacity" type="number" step="0.01" min="0" max="1" placeholder="0.08" />
+        </div>
+        <div>
+          <label>Focus Child Text Color</label>
+          <input id="focusChildTextColor" type="text" placeholder="#0F172A" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Focus Layer Z-Index</label>
+          <input id="focusLayerZIndex" type="number" step="1" placeholder="120" />
+        </div>
+        <div>
+          <label>Overview Layer Z-Index</label>
+          <input id="overviewLayerZIndex" type="number" step="1" placeholder="1" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Relation Reveal Mode</label>
+          <select id="relationRevealMode">
+            <option value="progressive" selected>progressive</option>
+            <option value="deferred">deferred</option>
+          </select>
+        </div>
+        <div>
+          <label>Relation Line Color</label>
+          <input id="relationLineColor" type="text" placeholder="#F59E0B" />
+        </div>
+      </div>
+
+      <label>Extra Env JSON (optional, keys must start with MINDMAP_)</label>
+      <textarea id="extraParams" style="min-height:120px" placeholder='{"MINDMAP_VERTICAL_GAP": "2.0"}'></textarea>
+
+      <button id="renderBtn">Start Render</button>
+    </div>
+
+    <div class="card">
+      <h3>4) JSON Preview and Edit</h3>
+      <textarea id="jsonEditor" placeholder="Upload and parse xmind first, or paste JSON directly"></textarea>
+
+      <h3>5) Job Status</h3>
+      <div>Job ID: <span id="jobId">-</span></div>
+      <div>Status: <span id="jobStatus" class="status">idle</span></div>
+      <div class="kv">
+        <div class="muted">Render Mode</div><div id="renderMode">-</div>
+        <div class="muted">Output Name</div><div id="outputNameStatus">-</div>
+        <div class="muted">Result JSON</div><div id="resultJsonPath" class="mono">-</div>
+      </div>
+      <pre id="logBox"></pre>
+
+      <div class="section">
+        <h3>6) Artifacts</h3>
+        <div id="artifactList" class="list muted">No artifacts yet</div>
+      </div>
+
+      <div class="section">
+        <h3>7) Warnings / Errors</h3>
+        <div id="issueList" class="list muted">No warnings or errors</div>
+      </div>
+
+      <h3>8) Video Preview</h3>
+      <video id="videoPlayer" controls></video>
+      <div id="outputList"></div>
+    </div>
+  </div>
+
+  <script>
+    const parseBtn = document.getElementById('parseBtn');
+    const renderBtn = document.getElementById('renderBtn');
+    const jsonEditor = document.getElementById('jsonEditor');
+    const logBox = document.getElementById('logBox');
+    const jobIdEl = document.getElementById('jobId');
+    const jobStatusEl = document.getElementById('jobStatus');
+    const videoPlayer = document.getElementById('videoPlayer');
+    const outputList = document.getElementById('outputList');
+    const artifactList = document.getElementById('artifactList');
+    const issueList = document.getElementById('issueList');
+    const renderPreset = document.getElementById('renderPreset');
+    const sceneNameInput = document.getElementById('sceneName');
+    const manimFileInput = document.getElementById('manimFile');
+    const renderModeEl = document.getElementById('renderMode');
+    const outputNameStatusEl = document.getElementById('outputNameStatus');
+    const resultJsonPathEl = document.getElementById('resultJsonPath');
+    const hintBox = document.getElementById('logBox');
+    const apiBase = (() => {
+      const m = window.location.pathname.match(/^\/(xmindvideo)(\/|$)/);
+      return m ? `/${m[1]}` : '';
+    })();
+
+    let pollTimer = null;
+
+    function applyRenderPreset() {
+      if (renderPreset.value === 'classic_mindmap') {
+        sceneNameInput.value = 'MindMapEngineScene';
+        manimFileInput.value = 'mindmap_engine.py';
+        document.getElementById('autoVoice').value = 'false';
+        return;
+      }
+      sceneNameInput.value = 'ShortVideoRendererScene';
+      manimFileInput.value = 'short_video_renderer.py';
+      document.getElementById('autoVoice').value = 'true';
+    }
+
+    function renderArtifacts(artifacts) {
+      artifactList.innerHTML = '';
+      const entries = Object.entries(artifacts || {}).filter(([, value]) => value !== null && value !== '' && !(Array.isArray(value) && value.length === 0));
+      if (!entries.length) {
+        artifactList.textContent = 'No artifacts yet';
+        artifactList.className = 'list muted';
+        return;
+      }
+      artifactList.className = 'list';
+      for (const [key, value] of entries) {
+        const item = document.createElement('div');
+        item.className = 'mono';
+        if (Array.isArray(value)) {
+          item.textContent = `${key}: ${value.join(', ')}`;
+        } else if (typeof value === 'object') {
+          item.textContent = `${key}: ${JSON.stringify(value)}`;
+        } else {
+          item.textContent = `${key}: ${String(value)}`;
+        }
+        artifactList.appendChild(item);
+      }
+    }
+
+    function renderIssues(warnings, errors) {
+      issueList.innerHTML = '';
+      const warningList = Array.isArray(warnings) ? warnings.filter(Boolean) : [];
+      const errorList = Array.isArray(errors) ? errors.filter(Boolean) : [];
+      if (!warningList.length && !errorList.length) {
+        issueList.textContent = 'No warnings or errors';
+        issueList.className = 'list muted';
+        return;
+      }
+      issueList.className = 'list';
+      for (const warning of warningList) {
+        const item = document.createElement('div');
+        item.className = 'warn';
+        item.textContent = `WARNING: ${warning}`;
+        issueList.appendChild(item);
+      }
+      for (const error of errorList) {
+        const item = document.createElement('div');
+        item.className = 'error';
+        item.textContent = `ERROR: ${error}`;
+        issueList.appendChild(item);
+      }
+    }
+
+    function collectParams() {
+      const params = {};
+      const deprecatedKeys = new Set([
+        'MINDMAP_FOCUS_BRANCH_SCALE',
+        'MINDMAP_COMPLETED_BRANCH_OPACITY',
+        'MINDMAP_ACTIVE_BRANCH_OPACITY',
+        'MINDMAP_CAMERA_FOCUS_X_BIAS_RATIO',
+        'MINDMAP_CAMERA_FOCUS_Y_BIAS_RATIO',
+      ]);
+      const directMap = {
+        MINDMAP_BACKGROUND_COLOR: document.getElementById('bgColor').value,
+        MINDMAP_TEXT_COLOR_SCHEME: document.getElementById('textScheme').value,
+        MINDMAP_TEXT_COLOR: document.getElementById('textColor').value,
+        MINDMAP_LAYOUT_MODE: document.getElementById('layoutMode').value,
+        MINDMAP_CONNECTOR_STYLE: document.getElementById('connectorStyle').value,
+        MINDMAP_NODE_SCALE: document.getElementById('nodeScale').value,
+        MINDMAP_MIN_FIT_SCALE: document.getElementById('minFitScale').value,
+        MINDMAP_HORIZONTAL_GAP: document.getElementById('horizontalGap').value,
+        MINDMAP_VERTICAL_GAP: document.getElementById('verticalGap').value,
+        MINDMAP_FONT_SIZE: document.getElementById('fontSize').value,
+        MINDMAP_SPEED_FACTOR: document.getElementById('speedFactor').value,
+        MINDMAP_TARGET_DURATION: document.getElementById('targetDuration').value,
+        MINDMAP_FINAL_WAIT: document.getElementById('finalWait').value,
+        MINDMAP_FRAME_PADDING: document.getElementById('framePadding').value,
+        MINDMAP_WRAP_CHARS: document.getElementById('wrapChars').value,
+        MINDMAP_PRESENTATION_MODE: document.getElementById('presentationMode').value,
+        MINDMAP_CAMERA_MODE: document.getElementById('cameraMode').value,
+        MINDMAP_CAMERA_FOCUS_PADDING: document.getElementById('cameraFocusPadding').value,
+        MINDMAP_CAMERA_MAX_FOCUS_SCALE: document.getElementById('cameraMaxFocusScale').value,
+        MINDMAP_CAMERA_FOCUS_RUN_TIME: document.getElementById('cameraFocusRunTime').value,
+        MINDMAP_CAMERA_RETURN_RUN_TIME: document.getElementById('cameraReturnRunTime').value,
+        MINDMAP_BRANCH_SWITCH_DELAY: document.getElementById('branchSwitchDelay').value,
+        MINDMAP_ROOT_REVEAL_DELAY: document.getElementById('rootRevealDelay').value,
+        MINDMAP_OVERVIEW_DIM_OPACITY: document.getElementById('overviewDimOpacity').value,
+        MINDMAP_FOCUS_LAYER_Z_INDEX: document.getElementById('focusLayerZIndex').value,
+        MINDMAP_OVERVIEW_LAYER_Z_INDEX: document.getElementById('overviewLayerZIndex').value,
+        MINDMAP_FOCUS_CHILD_TEXT_COLOR: document.getElementById('focusChildTextColor').value,
+        MINDMAP_RELATION_REVEAL_MODE: document.getElementById('relationRevealMode').value,
+        MINDMAP_RELATION_LINE_COLOR: document.getElementById('relationLineColor').value,
+      };
+
+      for (const [k, v] of Object.entries(directMap)) {
+        if (v !== '') params[k] = String(v);
+      }
+
+      const extraText = document.getElementById('extraParams').value.trim();
+      if (extraText) {
+        try {
+          const extraObj = JSON.parse(extraText);
+          for (const [k, v] of Object.entries(extraObj)) {
+            if (String(k).startsWith('MINDMAP_')) {
+              const key = String(k).toUpperCase();
+              if (deprecatedKeys.has(key)) {
+                continue;
+              }
+              params[key] = String(v);
+            }
+          }
+        } catch (e) {
+          throw new Error('Invalid extra env JSON');
+        }
+      }
+
+      return params;
+    }
+
+    renderPreset.addEventListener('change', applyRenderPreset);
+    applyRenderPreset();
+
+    async function pollJob(jobId) {
+      if (pollTimer) clearInterval(pollTimer);
+      pollTimer = setInterval(async () => {
+        const res = await fetch(`${apiBase}/api/render/${jobId}`);
+        if (!res.ok) {
+          jobStatusEl.textContent = 'error';
+          return;
+        }
+        const data = await res.json();
+        jobStatusEl.textContent = data.status;
+        renderModeEl.textContent = data.render_mode || '-';
+        outputNameStatusEl.textContent = data.output_name || '-';
+        resultJsonPathEl.textContent = data.result_json || '-';
+        logBox.textContent = (data.log_tail || []).join('\n');
+        renderArtifacts(data.artifacts || {});
+        renderIssues(data.warnings || [], data.errors || []);
+
+        outputList.innerHTML = '';
+        (data.outputs || []).forEach(item => {
+          const a = document.createElement('a');
+          a.href = `${apiBase}${item.url}`;
+          a.textContent = item.path;
+          a.target = '_blank';
+          a.style.display = 'block';
+          outputList.appendChild(a);
+        });
+
+        if (data.status === 'success') {
+          clearInterval(pollTimer);
+          if (data.outputs && data.outputs.length > 0) {
+            videoPlayer.src = `${apiBase}${data.outputs[0].url}`;
+          }
+        }
+
+        if (data.status === 'failed') {
+          clearInterval(pollTimer);
+          if (data.error) {
+            alert(data.error);
+          }
+        }
+      }, 2000);
+    }
+
+    parseBtn.addEventListener('click', async () => {
+      const fileInput = document.getElementById('xmindFile');
+      const sheetIndex = document.getElementById('sheetIndex').value || '0';
+      if (!fileInput.files || fileInput.files.length === 0) {
+        alert('Please choose an xmind file first');
+        return;
+      }
+
+      const fd = new FormData();
+      fd.append('file', fileInput.files[0]);
+      fd.append('sheet_index', sheetIndex);
+
+      parseBtn.disabled = true;
+      parseBtn.textContent = 'Parsing...';
+
+      try {
+        const res = await fetch(`${apiBase}/api/xmind/parse`, { method: 'POST', body: fd });
+        if (!res.ok) {
+          const err = await res.json();
+          throw new Error(err.detail || 'Parse failed');
+        }
+        const data = await res.json();
+        jsonEditor.value = JSON.stringify(data.json_data, null, 2);
+        logBox.textContent = (data.stdout || []).join('\n');
+      } catch (e) {
+        alert(e.message || 'Parse failed');
+      } finally {
+        parseBtn.disabled = false;
+        parseBtn.textContent = 'Parse to JSON';
+      }
+    });
+
+    renderBtn.addEventListener('click', async () => {
+      let jsonData;
+      try {
+        jsonData = JSON.parse(jsonEditor.value);
+      } catch (e) {
+        alert('Invalid JSON');
+        return;
+      }
+
+      let params;
+      try {
+        params = collectParams();
+      } catch (e) {
+        alert(e.message || 'Invalid params');
+        return;
+      }
+
+      const payload = {
+        json_data: jsonData,
+        quality: document.getElementById('quality').value,
+        growth_style: document.getElementById('growthStyle').value,
+        split_level: Number(document.getElementById('splitLevel').value),
+        scene_name: document.getElementById('sceneName').value,
+        manim_file: document.getElementById('manimFile').value,
+        output_name: document.getElementById('outputName').value,
+        auto_voice: document.getElementById('autoVoice').value === 'true',
+        voice_manifest_json: document.getElementById('voiceManifestJson').value,
+        voice: document.getElementById('voice').value || 'zh-CN-XiaoxiaoNeural',
+        rate: document.getElementById('voiceRate').value || '+0%',
+        pitch: document.getElementById('voicePitch').value || '+0Hz',
+        volume: document.getElementById('voiceVolume').value || '+0%',
+        params,
+      };
+
+      renderBtn.disabled = true;
+      renderBtn.textContent = 'Submitted...';
+
+      try {
+        const res = await fetch(`${apiBase}/api/render/start`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+        if (!res.ok) {
+          const err = await res.json();
+          throw new Error(err.detail || 'Render submit failed');
+        }
+
+        const data = await res.json();
+        jobIdEl.textContent = data.job_id;
+        jobStatusEl.textContent = data.status;
+        renderModeEl.textContent = data.render_mode || '-';
+        outputNameStatusEl.textContent = data.output_name || '-';
+        resultJsonPathEl.textContent = '-';
+        logBox.textContent = 'Job submitted. Waiting...';
+        videoPlayer.src = '';
+        outputList.innerHTML = '';
+        artifactList.textContent = 'Waiting for render artifacts...';
+        artifactList.className = 'list muted';
+        issueList.textContent = 'No warnings or errors';
+        issueList.className = 'list muted';
+        await pollJob(data.job_id);
+      } catch (e) {
+        alert(e.message || 'Submit failed');
+      } finally {
+        renderBtn.disabled = false;
+        renderBtn.textContent = 'Start Render';
+      }
+    });
+
+    async function loadRenderOptions() {
+      try {
+        const res = await fetch(`${apiBase}/api/render/options`);
+        if (!res.ok) return;
+        const data = await res.json();
+
+        if (data.default_scene_name) {
+          document.getElementById('sceneName').value = data.default_scene_name;
+        }
+        if (data.default_manim_file) {
+          document.getElementById('manimFile').value = data.default_manim_file;
+        }
+        if (typeof data.default_auto_voice === 'boolean') {
+          document.getElementById('autoVoice').value = String(data.default_auto_voice);
+        }
+        if (data.default_voice) {
+          document.getElementById('voice').value = data.default_voice;
+        }
+        if (data.default_rate) {
+          document.getElementById('voiceRate').value = data.default_rate;
+        }
+        if (data.default_pitch) {
+          document.getElementById('voicePitch').value = data.default_pitch;
+        }
+        if (data.default_volume) {
+          document.getElementById('voiceVolume').value = data.default_volume;
+        }
+
+        if (data.param_hints && typeof data.param_hints === 'object') {
+          const lines = ['Available param hints:'];
+          for (const [k, v] of Object.entries(data.param_hints)) {
+            lines.push(`${k}: ${v}`);
+          }
+          hintBox.textContent = lines.join('\n');
+        }
+      } catch (e) {
+      }
+    }
+
+    loadRenderOptions();
+  </script>
+</body>
+</html>

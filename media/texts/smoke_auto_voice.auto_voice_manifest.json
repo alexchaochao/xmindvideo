@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "provider": "edge_tts",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "node_count": 3,
+  "nodes": {
+    "branch-1": {
+      "node_id": "branch-1",
+      "title": "Start With Real Tools",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "Do not learn concepts in the abstract",
+      "subtitle_text": "Start with real tools, not abstract concepts.",
+      "audio_path": "media\\audio\\smoke_auto_voice_auto_voice\\branch-1_55370bbe5ac5.mp3",
+      "duration": 3.264,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 1.59,
+          "text": "Start with real tools,"
+        },
+        {
+          "index": 2,
+          "start": 1.59,
+          "duration": 1.674,
+          "text": "not abstract concepts."
+        }
+      ]
+    },
+    "node-1": {
+      "node_id": "node-1",
+      "title": "Compare Good Models",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "Compare Good Models",
+      "subtitle_text": "Compare a few strong models before going deep.",
+      "audio_path": "media\\audio\\smoke_auto_voice_auto_voice\\node-1_9ef26b7a2c3a.mp3",
+      "duration": 1.992,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 0.919,
+          "text": "Compare a few strong m"
+        },
+        {
+          "index": 2,
+          "start": 0.919,
+          "duration": 0.97,
+          "text": "odels before going dee"
+        },
+        {
+          "index": 3,
+          "start": 1.889,
+          "duration": 0.12,
+          "text": "p."
+        }
+      ]
+    },
+    "branch-2": {
+      "node_id": "branch-2",
+      "title": "Build Around Your Context",
+      "provider": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "volume": "+0%",
+      "text": "Build Around Your Context",
+      "subtitle_text": "The fastest path is solving your own problem first.",
+      "audio_path": "media\\audio\\smoke_auto_voice_auto_voice\\branch-2_05f93980fa7b.mp3",
+      "duration": 2.328,
+      "subtitle_segments": [
+        {
+          "index": 1,
+          "start": 0.0,
+          "duration": 0.975,
+          "text": "The fastest path is so"
+        },
+        {
+          "index": 2,
+          "start": 0.975,
+          "duration": 1.029,
+          "text": "lving your own problem"
+        },
+        {
+          "index": 3,
+          "start": 2.004,
+          "duration": 0.324,
+          "text": "first."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+[Unit]
+Description=MoveMoive MindMap FastAPI Service
+After=network.target
+
+[Service]
+Type=simple
+User=__SERVICE_USER__
+Group=__SERVICE_GROUP__
+WorkingDirectory=__WORK_DIR__
+ExecStart=__PYTHON_BIN__ -m uvicorn main:app --host 0.0.0.0 --port __PORT__
+Restart=always
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

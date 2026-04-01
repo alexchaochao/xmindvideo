@@ -1,0 +1,168 @@
+{
+  "topic": "AI学习方法论",
+  "id": "4nnb9fub45q0qrmubv9tal680a",
+  "children": [
+    {
+      "topic": "尝试优秀的AI模型工具",
+      "id": "6u19prhqtvrc97s2qn6u7j9nbo",
+      "children": [
+        {
+          "topic": "OpenAI",
+          "id": "1paku31v044bd4ghhis7rvc7a7"
+        },
+        {
+          "topic": "Gemini",
+          "id": "0i8qib32l335sad5lu8srl8o66"
+        },
+        {
+          "topic": "calude",
+          "id": "3be8ph2fng7ub4fbeok4r03cj4"
+        },
+        {
+          "topic": "deepseek",
+          "id": "02kebe924r50abre0j4e4ltmis"
+        }
+      ]
+    },
+    {
+      "topic": "逐步深入了解目前AI的应用和边界",
+      "id": "5f5nbjmfspvei89tujvgk3p2h1",
+      "children": [
+        {
+          "topic": "大模型",
+          "id": "0h05qr0rbd66bk5pnh85ia85s4",
+          "children": [
+            {
+              "topic": "prompt",
+              "id": "398qhkoovi0qsl13jb48ce4di5",
+              "children": [
+                {
+                  "topic": "SMART原则",
+                  "id": "65nm93a4nc3r97je7th0f3d0cn"
+                },
+                {
+                  "topic": "4W1H原则",
+                  "id": "30731i97fsb05g026n842v1b73"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "topic": "agent",
+          "id": "28qk3jgaee99neeg9jgg0dsocc",
+          "children": [
+            {
+              "topic": "大模型+工具+主题任务",
+              "id": "21shvvpts5847msh6di0g4hk3e"
+            }
+          ]
+        },
+        {
+          "topic": "工作流",
+          "id": "79ia081dekfpqdisnqd32ulnuc",
+          "children": [
+            {
+              "topic": "若干agent+工具+接口",
+              "id": "0sp24ri41oorq7d69aop9a8bq1"
+            }
+          ]
+        },
+        {
+          "topic": "claw平台",
+          "id": "4pq4h5h3a1ghttt3dj1cfsktar",
+          "children": [
+            {
+              "topic": "claw有很高权限，具备任务安排和主机使用的助手管家",
+              "id": "75osgt56fm4bdnk3s01mplgn68"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "你想/可以做什么",
+      "id": "3fpilbdnktndhkjb5d34p77sp1",
+      "children": [
+        {
+          "topic": "结合外部需求",
+          "id": "7kglh69lsdgsrdvbctk4aed1oo"
+        },
+        {
+          "topic": "结合自己的兴趣点",
+          "id": "14fsgrp9mgertb0klpagbq2kn6"
+        },
+        {
+          "topic": "结合自己的背景：学习、工作",
+          "id": "469cm0u9dhdhqotlr95hr5okbu"
+        }
+      ],
+      "summaries": [
+        {
+          "topic": "应用",
+          "id": "4oir71iek51uun05e985dtrpsu",
+          "children": [
+            {
+              "topic": "个人邮件/信息助手",
+              "id": "1pg5qogri939hn9dsnoa8orr4m"
+            },
+            {
+              "topic": "个人自动化运营流",
+              "id": "2bu53i1g71ucs2cjain1ullem6"
+            },
+            {
+              "topic": "投资套利工具",
+              "id": "4kms0u7doj74f05f8eq970u3ci"
+            }
+          ],
+          "node_type": "summary",
+          "summary_range": [
+            0,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "summaries": [
+    {
+      "topic": "生产工具",
+      "id": "3t7v0v74sfh6tqqa0lk96gsfs4",
+      "children": [
+        {
+          "topic": "模型API",
+          "id": "5eqnsg2q88qvb4jvk8r4jfqnsq"
+        },
+        {
+          "topic": "传统工具：google、yt-dlp、ffmpeg",
+          "id": "61a9dkrb9t3bb6va4f2hgf15or"
+        },
+        {
+          "topic": "工作流：coze、autogen、n8n、dify",
+          "id": "0mf5r5mvqf9ekcgdhu57ou4v5o"
+        },
+        {
+          "topic": "vibecoding：cursor、copilot、codex、opux",
+          "id": "4fpiidcgheitfk81785s7cfq4r"
+        }
+      ],
+      "node_type": "summary",
+      "summary_range": [
+        1,
+        1
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "source": "6u19prhqtvrc97s2qn6u7j9nbo",
+      "target": "5f5nbjmfspvei89tujvgk3p2h1",
+      "label": "定期更新"
+    },
+    {
+      "source": "5f5nbjmfspvei89tujvgk3p2h1",
+      "target": "3fpilbdnktndhkjb5d34p77sp1",
+      "label": "定期更新"
+    }
+  ]
+}

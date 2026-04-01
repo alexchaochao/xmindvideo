@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "topic": "AI Learning",
+  "root_id": "root",
+  "duration": 12.53,
+  "duration_source": "estimate",
+  "branch_count": 2,
+  "branches": [
+    {
+      "branch_id": "branch-1",
+      "title": "Start Here",
+      "start": 0.8,
+      "end": 7.95,
+      "node_count": 2,
+      "nodes": [
+        {
+          "node_id": "branch-1",
+          "title": "Start With Real Tools",
+          "start": 1.08,
+          "duration": 3.59,
+          "card_template": "summary",
+          "has_image": false,
+          "audio_path": ""
+        },
+        {
+          "node_id": "node-1",
+          "title": "Compare Good Models",
+          "start": 4.73,
+          "duration": 2.64,
+          "card_template": "summary",
+          "has_image": false,
+          "audio_path": ""
+        }
+      ]
+    },
+    {
+      "branch_id": "branch-2",
+      "title": "Build Something",
+      "start": 8.3,
+      "end": 11.73,
+      "node_count": 1,
+      "nodes": [
+        {
+          "node_id": "branch-2",
+          "title": "Build Around Your Context",
+          "start": 8.58,
+          "duration": 2.57,
+          "card_template": "summary",
+          "has_image": false,
+          "audio_path": ""
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-0001",
+      "kind": "overview_intro",
+      "branch_id": "root",
+      "node_id": "root",
+      "start": 0.0,
+      "duration": 0.8,
+      "payload": {
+        "topic": "AI Learning",
+        "branch_count": 2
+      }
+    },
+    {
+      "id": "evt-0002",
+      "kind": "branch_focus_on",
+      "branch_id": "branch-1",
+      "node_id": "branch-1",
+      "start": 0.8,
+      "duration": 0.28,
+      "payload": {
+        "title": "Start Here",
+        "index": 1,
+        "node_total": 2
+      }
+    },
+    {
+      "id": "evt-0003",
+      "kind": "node_highlight_on",
+      "branch_id": "branch-1",
+      "node_id": "branch-1",
+      "start": 1.08,
+      "duration": 0.18,
+      "payload": {
+        "title": "Start With Real Tools",
+        "depth": 1,
+        "index": 1,
+        "total": 2
+      }
+    },
+    {
+      "id": "evt-0004",
+      "kind": "node_card_enter",
+      "branch_id": "branch-1",
+      "node_id": "branch-1",
+      "start": 1.08,
+      "duration": 0.24,
+      "payload": {
+        "title": "Start With Real Tools",
+        "subtitle": "Do not learn concepts in the abstract",
+        "bullets": [
+          "Try one strong model first",
+          "Write down concrete use cases"
+        ],
+        "keywords": [],
+        "audio_path": "",
+        "node_type": "point",
+        "card_template": "summary",
+        "node_index": 1,
+        "node_total": 2
+      }
+    },
+    {
+      "id": "evt-0005",
+      "kind": "bullet_enter",
+      "branch_id": "branch-1",
+      "node_id": "branch-1",
+      "start": 1.42,
+      "duration": 0.18,
+      "payload": {
+        "index": 1,
+        "text": "Try one strong model first"
+      }
+    },
+    {
+      "id": "evt-0006",
+      "kind": "bullet_enter",
+      "branch_id": "branch-1",
+      "node_id": "branch-1",
+      "start": 1.8,
+      "duration": 0.18,
+      "payload": {
+        "index": 2,
+        "text": "Write down concrete use cases"
+      }
+    },
+    {
+      "id": "evt-0007",
+      "kind": "subtitle_segment",
+      "branch_id": "branch-1",
+      "node_id": "branch-1",
+      "start": 1.08,
+      "duration": 3.59,
+      "payload": {
+        "text": "Start with real tools, not abstract concepts.",
+        "keywords": [],
+        "segments": []
+      }
+    },
+    {
+      "id": "evt-0008",
+      "kind": "voice_segment",
+      "branch_id": "branch-1",
+      "node_id": "branch-1",
+      "start": 1.08,
+      "duration": 3.59,
+      "payload": {
+        "text": "Do not learn concepts in the abstract",
+        "audio_path": "",
+        "provider": "",
+        "voice": ""
+      }
+    },
+    {
+      "id": "evt-0009",
+      "kind": "node_card_exit",
+      "branch_id": "branch-1",
+      "node_id": "branch-1",
+      "start": 4.67,
+      "duration": 0.12,
+      "payload": {
+        "node_type": "point"
+      }
+    },
+    {
+      "id": "evt-0010",
+      "kind": "node_highlight_off",
+      "branch_id": "branch-1",
+      "node_id": "branch-1",
+      "start": 4.67,
+      "duration": 0.12,
+      "payload": {
+        "index": 1,
+        "total": 2
+      }
+    },
+    {
+      "id": "evt-0011",
+      "kind": "node_highlight_on",
+      "branch_id": "branch-1",
+      "node_id": "node-1",
+      "start": 4.73,
+      "duration": 0.18,
+      "payload": {
+        "title": "Compare Good Models",
+        "depth": 2,
+        "index": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "evt-0012",
+      "kind": "node_card_enter",
+      "branch_id": "branch-1",
+      "node_id": "node-1",
+      "start": 4.73,
+      "duration": 0.24,
+      "payload": {
+        "title": "Compare Good Models",
+        "subtitle": "",
+        "bullets": [
+          "OpenAI",
+          "Claude",
+          "Gemini"
+        ],
+        "keywords": [],
+        "audio_path": "",
+        "node_type": "point",
+        "card_template": "summary",
+        "node_index": 2,
+        "node_total": 2
+      }
+    },
+    {
+      "id": "evt-0013",
+      "kind": "bullet_enter",
+      "branch_id": "branch-1",
+      "node_id": "node-1",
+      "start": 5.07,
+      "duration": 0.18,
+      "payload": {
+        "index": 1,
+        "text": "OpenAI"
+      }
+    },
+    {
+      "id": "evt-0014",
+      "kind": "bullet_enter",
+      "branch_id": "branch-1",
+      "node_id": "node-1",
+      "start": 5.45,
+      "duration": 0.18,
+      "payload": {
+        "index": 2,
+        "text": "Claude"
+      }
+    },
+    {
+      "id": "evt-0015",
+      "kind": "bullet_enter",
+      "branch_id": "branch-1",
+      "node_id": "node-1",
+      "start": 5.83,
+      "duration": 0.18,
+      "payload": {
+        "index": 3,
+        "text": "Gemini"
+      }
+    },
+    {
+      "id": "evt-0016",
+      "kind": "subtitle_segment",
+      "branch_id": "branch-1",
+      "node_id": "node-1",
+      "start": 4.73,
+      "duration": 2.64,
+      "payload": {
+        "text": "Compare a few strong models before going deep.",
+        "keywords": [],
+        "segments": []
+      }
+    },
+    {
+      "id": "evt-0017",
+      "kind": "voice_segment",
+      "branch_id": "branch-1",
+      "node_id": "node-1",
+      "start": 4.73,
+      "duration": 2.64,
+      "payload": {
+        "text": "Compare Good Models",
+        "audio_path": "",
+        "provider": "",
+        "voice": ""
+      }
+    },
+    {
+      "id": "evt-0018",
+      "kind": "node_card_exit",
+      "branch_id": "branch-1",
+      "node_id": "node-1",
+      "start": 7.37,
+      "duration": 0.12,
+      "payload": {
+        "node_type": "point"
+      }
+    },
+    {
+      "id": "evt-0019",
+      "kind": "node_highlight_off",
+      "branch_id": "branch-1",
+      "node_id": "node-1",
+      "start": 7.37,
+      "duration": 0.12,
+      "payload": {
+        "index": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "evt-0020",
+      "kind": "chapter_summary",
+      "branch_id": "branch-1",
+      "node_id": "branch-1",
+      "start": 7.37,
+      "duration": 0.36,
+      "payload": {
+        "title": "Start Here",
+        "node_count": 2
+      }
+    },
+    {
+      "id": "evt-0021",
+      "kind": "branch_focus_off",
+      "branch_id": "branch-1",
+      "node_id": "branch-1",
+      "start": 7.73,
+      "duration": 0.22,
+      "payload": {
+        "title": "Start Here"
+      }
+    },
+    {
+      "id": "evt-0022",
+      "kind": "branch_focus_on",
+      "branch_id": "branch-2",
+      "node_id": "branch-2",
+      "start": 8.3,
+      "duration": 0.28,
+      "payload": {
+        "title": "Build Something",
+        "index": 2,
+        "node_total": 1
+      }
+    },
+    {
+      "id": "evt-0023",
+      "kind": "node_highlight_on",
+      "branch_id": "branch-2",
+      "node_id": "branch-2",
+      "start": 8.58,
+      "duration": 0.18,
+      "payload": {
+        "title": "Build Around Your Context",
+        "depth": 1,
+        "index": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "evt-0024",
+      "kind": "node_card_enter",
+      "branch_id": "branch-2",
+      "node_id": "branch-2",
+      "start": 8.58,
+      "duration": 0.24,
+      "payload": {
+        "title": "Build Around Your Context",
+        "subtitle": "",
+        "bullets": [
+          "Pick one repeated task",
+          "Turn it into a small workflow"
+        ],
+        "keywords": [],
+        "audio_path": "",
+        "node_type": "point",
+        "card_template": "summary",
+        "node_index": 1,
+        "node_total": 1
+      }
+    },
+    {
+      "id": "evt-0025",
+      "kind": "bullet_enter",
+      "branch_id": "branch-2",
+      "node_id": "branch-2",
+      "start": 8.92,
+      "duration": 0.18,
+      "payload": {
+        "index": 1,
+        "text": "Pick one repeated task"
+      }
+    },
+    {
+      "id": "evt-0026",
+      "kind": "bullet_enter",
+      "branch_id": "branch-2",
+      "node_id": "branch-2",
+      "start": 9.3,
+      "duration": 0.18,
+      "payload": {
+        "index": 2,
+        "text": "Turn it into a small workflow"
+      }
+    },
+    {
+      "id": "evt-0027",
+      "kind": "subtitle_segment",
+      "branch_id": "branch-2",
+      "node_id": "branch-2",
+      "start": 8.58,
+      "duration": 2.57,
+      "payload": {
+        "text": "The fastest path is solving your own problem first.",
+        "keywords": [],
+        "segments": []
+      }
+    },
+    {
+      "id": "evt-0028",
+      "kind": "voice_segment",
+      "branch_id": "branch-2",
+      "node_id": "branch-2",
+      "start": 8.58,
+      "duration": 2.57,
+      "payload": {
+        "text": "Build Around Your Context",
+        "audio_path": "",
+        "provider": "",
+        "voice": ""
+      }
+    },
+    {
+      "id": "evt-0029",
+      "kind": "node_card_exit",
+      "branch_id": "branch-2",
+      "node_id": "branch-2",
+      "start": 11.15,
+      "duration": 0.12,
+      "payload": {
+        "node_type": "point"
+      }
+    },
+    {
+      "id": "evt-0030",
+      "kind": "node_highlight_off",
+      "branch_id": "branch-2",
+      "node_id": "branch-2",
+      "start": 11.15,
+      "duration": 0.12,
+      "payload": {
+        "index": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "evt-0031",
+      "kind": "chapter_summary",
+      "branch_id": "branch-2",
+      "node_id": "branch-2",
+      "start": 11.15,
+      "duration": 0.36,
+      "payload": {
+        "title": "Build Something",
+        "node_count": 1
+      }
+    },
+    {
+      "id": "evt-0032",
+      "kind": "branch_focus_off",
+      "branch_id": "branch-2",
+      "node_id": "branch-2",
+      "start": 11.51,
+      "duration": 0.22,
+      "payload": {
+        "title": "Build Something"
+      }
+    },
+    {
+      "id": "evt-0033",
+      "kind": "outro_overview",
+      "branch_id": "root",
+      "node_id": "root",
+      "start": 11.73,
+      "duration": 0.8,
+      "payload": {
+        "topic": "AI Learning"
+      }
+    }
+  ]
+}

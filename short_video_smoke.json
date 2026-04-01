@@ -1,0 +1,45 @@
+{
+  "topic": "AI Learning",
+  "children": [
+    {
+      "id": "branch-1",
+      "topic": "Start Here",
+      "present": {
+        "title": "Start With Real Tools",
+        "subtitle": "Do not learn concepts in the abstract",
+        "subtitle_text": "Start with real tools, not abstract concepts.",
+        "bullets": [
+          "Try one strong model first",
+          "Write down concrete use cases"
+        ]
+      },
+      "children": [
+        {
+          "id": "node-1",
+          "topic": "Try Models",
+          "present": {
+            "title": "Compare Good Models",
+            "subtitle_text": "Compare a few strong models before going deep.",
+            "bullets": [
+              "OpenAI",
+              "Claude",
+              "Gemini"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "branch-2",
+      "topic": "Build Something",
+      "present": {
+        "title": "Build Around Your Context",
+        "subtitle_text": "The fastest path is solving your own problem first.",
+        "bullets": [
+          "Pick one repeated task",
+          "Turn it into a small workflow"
+        ]
+      }
+    }
+  ]
+}

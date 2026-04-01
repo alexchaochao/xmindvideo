@@ -1,0 +1,11 @@
+1
+00:00:01,080 --> 00:00:04,670
+Start with real tools, not abstract concepts.
+
+2
+00:00:04,730 --> 00:00:07,370
+Compare a few strong models before going deep.
+
+3
+00:00:08,580 --> 00:00:11,150
+The fastest path is solving your own problem first.
